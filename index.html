@@ -22,6 +22,7 @@
                 <div class="topic-card" onclick="startQuiz('quiz-test')">
                     <h2>Кырдьык уонна сымыйа</h2>
                     <p>Саха сирин туһунан кырдьык уонна сымыйа боппуруостар (Правда или Ложь о Якутии)</p>
+                    <button class="startBtn" onclick="startQuiz('quiz-test')">Оонньуу сагалыыта</button>
                 </div>
 
                 <div class="topic-card" onclick="selectTopic('soon')">
@@ -46,13 +47,14 @@
                 <h2 id="question-text" class="question-text">Вопрос загружается...</h2>
                 
                 <div class="buttons game-buttons">
-                    <button class="btn true" onclick="handleAnswer('true')">Кырдьык</button>
-                    <button class="btn false" onclick="handleAnswer('false')">Сымыйа</button>
+                    <button class="btn true" onclick="handleAnswer('true')">КЫРДЬЫК</button>
+                    <button class="btn false" onclick="handleAnswer('false')">СЫМЫЙА</button>
                 </div>
 
                 <div id="feedback" class="feedback" style="display: none;"></div>
                 <button id="next-btn" class="btn btn-secondary" style="display: none;" onclick="nextQuestion()">Аныгыскы →</button>
             </div>
+            <img src="ad.webp">
         </div>
     </div>
 
